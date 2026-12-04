@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Mote crescent moon mascot">
+  <rect width="1024" height="1024" fill="#000"/>
+  <path fill="#fff" fill-rule="evenodd" d="
+    M 742 180
+    C 590 116 412 148 294 264
+    C 176 380 151 559 224 698
+    C 297 837 444 919 594 900
+    C 722 884 830 808 900 704
+    C 821 778 719 819 610 817
+    C 432 814 294 674 294 496
+    C 294 318 432 178 610 178
+    C 657 178 702 178 742 180 Z"/>
+  <circle cx="488" cy="520" r="37" fill="#fff"/>
+  <circle cx="700" cy="520" r="37" fill="#fff"/>
+  <circle cx="498" cy="512" r="12" fill="#000"/>
+  <circle cx="710" cy="512" r="12" fill="#000"/>
+</svg>
